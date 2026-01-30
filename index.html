@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishna Chatbot</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+   
+    <header>
+        <h1>Interactive Chat with Lord Krishna</h1>
+        <p>Feel the peace of divine guidance</p>
+    </header>
+
+    <section class="main-content">
+        <div class="krishna-image-container">
+            <img src="bhagavad-gita.jpg" alt="Lord Krishna" class="krishna-image">
+        </div>
+
+        <div class="chatbot-container">
+            <button id="start-chat">Start Chat with Krishna</button>
+
+            <div id="chatbot" class="chatbot">
+                <div class="chatbot-body" id="chatbot-body">
+                    <!-- Messages will be inserted here -->
+                    <div class="krishna-message" id="krishna-message">
+                        <p>Welcome, dear one! How are you?</p>
+                    </div>
+                </div>
+
+                <div class="chatbot-footer">
+                    <input type="text" id="user-input" placeholder="Your reply here...">
+                    <button id="send-btn">Send</button>
+                </div>
+                
+                <div id="emoji-selection" class="emoji-selection" style="display:none;">
+                    <p>Select how you're feeling:</p>
+                    <span class="emoji" onclick="emojiSelect('😊')" src="happy.mp3">😊</span>
+                    <span class="emoji" onclick="emojiSelect('😔')">😔</span>
+                    <span class="emoji" onclick="emojiSelect('😎')">😎</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
